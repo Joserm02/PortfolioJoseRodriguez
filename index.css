@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { min-width: 320px; font-family: Arial, Helvetica, sans-serif; background: #f4f6f9; color: #252525; }
+.inicio { max-width: 950px; margin: 70px auto; padding: 30px 20px; text-align: center; }
+.inicio h1 { color: #203f88; font-size: 36px; margin-bottom: 8px; }
+.inicio > p { color: #666; margin-bottom: 35px; }
+.tarjetas-inicio { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.proyecto { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 35px 20px; box-shadow: 0 3px 12px #0000000d; }
+.proyecto h2 { color: #294c6b; margin-top: 0; }
+.proyecto p { color: #666; min-height: 24px; }
+.boton-inicio { display: inline-block; margin-top: 18px; padding: 11px 28px; background: #203f88; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; }
+.boton-inicio:hover { background: #162e68; }
+@media (max-width: 600px) { .tarjetas-inicio { grid-template-columns: 1fr; } .inicio { margin-top: 30px; } }
